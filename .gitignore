@@ -1,0 +1,10 @@
+
+---
+
+## 📄 2. `.gitignore`
+This tells Git which files/folders to ignore. Copy this:
+node_modules/
+*.log
+*.tmp
+.DS_Store
+dist/
